@@ -554,6 +554,65 @@ html{scroll-padding-top:76px;}
 /* SERVICIOS — enlaces activos */
 .svc-lnk{display:inline-block;transition:letter-spacing 0.3s;}
 .svc-lnk:hover{letter-spacing:0.42em;}
+
+
+/* =====================  v3 — MINIMALISMO DE LUJO  ===================== */
+/* Hero: enlaces finos, como el diseño original */
+.hero-ctas{gap:26px;align-items:center;margin-top:34px;}
+.lnk-lux{font-family:'Cinzel',serif;font-size:10.5px;letter-spacing:0.45em;text-transform:uppercase;color:var(--oro);padding:4px 0 6px;border-bottom:1px solid rgba(201,168,76,0.5);transition:color 0.4s,border-color 0.4s;}
+.lnk-lux:hover{color:var(--blanco);border-color:var(--blanco);}
+.lnk-sep{width:1px;height:16px;background:rgba(201,168,76,0.35);}
+@media(max-width:520px){.hero-ctas{gap:18px;width:auto;max-width:none;}.lnk-lux{font-size:9.5px;letter-spacing:0.34em;}}
+
+/* La Casa */
+.casa-s{background:#000;padding-top:120px;padding-bottom:120px;}
+.casa-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:88px;align-items:center;max-width:1180px;margin:0 auto;}
+.casa-foto{position:relative;}
+.casa-foto img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:grayscale(0.25) brightness(0.85) contrast(1.05);outline:1px solid rgba(201,168,76,0.3);outline-offset:-14px;}
+.casa-foto figcaption{margin-top:14px;font-family:'Cinzel',serif;font-size:8px;letter-spacing:0.4em;text-transform:uppercase;color:rgba(242,237,228,0.4);}
+.casa-txt h2{font-size:clamp(32px,3.6vw,50px);margin-bottom:22px;}
+.casa-lead{font-size:20px;line-height:1.75;color:rgba(242,237,228,0.72);font-style:italic;max-width:540px;margin-bottom:40px;}
+.hitos{list-style:none;border-top:1px solid var(--dim);}
+.hitos li{display:grid;grid-template-columns:72px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--dim);}
+.hito-y{font-family:'Cinzel',serif;font-size:13px;letter-spacing:0.12em;color:var(--oro);padding-top:3px;}
+.hitos strong{display:block;font-family:'Cinzel',serif;font-weight:400;font-size:10px;letter-spacing:0.38em;text-transform:uppercase;color:var(--blanco);margin-bottom:6px;}
+.hitos p{font-size:17px;line-height:1.65;color:var(--texto);}
+.casa-q{margin-top:34px;font-style:italic;font-size:20px;color:var(--oro-s);}
+@media(max-width:860px){.casa-s{padding-top:72px;padding-bottom:72px;}.casa-grid{grid-template-columns:1fr;gap:44px;}.casa-foto img{aspect-ratio:4/3;}.casa-lead{font-size:18px;}.hitos li{grid-template-columns:56px 1fr;gap:14px;}}
+
+/* Tienda minimal */
+.tienda-s{background:#000;}
+.tienda-s::before{opacity:0.22;}
+.tienda-hdr{margin-bottom:30px;}
+.tienda-hdr h2{font-size:clamp(32px,4vw,52px);}
+.tienda-sub{font-size:18px;letter-spacing:0.02em;margin-bottom:0;}
+.tienda-trust{margin-top:14px;font-family:'Cinzel',serif;font-size:8.5px;letter-spacing:0.36em;text-transform:uppercase;color:rgba(201,168,76,0.7);}
+.tienda-filtros{gap:30px;margin-bottom:48px;}
+.t-filt{border:none;padding:4px 0 6px;font-size:9px;letter-spacing:0.38em;border-bottom:1px solid transparent;}
+.t-filt:hover,.t-filt.active{border-bottom-color:var(--oro);}
+.prod-grid{gap:56px 34px;max-width:1120px;}
+.prod{background:none;border:none;}
+.prod:hover{transform:none;box-shadow:none;}
+.prod-img img{filter:brightness(0.94);}
+.prod:hover .prod-img img{transform:scale(1.03);}
+.prod-badge.outline{top:14px;left:14px;font-size:7px;padding:4px 10px;background:rgba(0,0,0,0.72);border-color:rgba(201,168,76,0.6);}
+.prod-info{padding:20px 0 0;text-align:center;}
+.prod-tela{font-size:7.5px;letter-spacing:0.36em;margin-bottom:8px;}
+.prod-name{font-size:19px;font-weight:400;line-height:1.3;margin-bottom:8px;}
+.prod-price{font-size:12px;letter-spacing:0.16em;}
+.prod-actions{padding:16px 0 0;gap:12px;justify-items:center;}
+.prod-actions .btn-buy{padding:12px 10px;font-size:8.5px;letter-spacing:0.36em;font-weight:400;}
+.btn-add.lnk{width:auto;border:none;border-bottom:1px solid rgba(242,237,228,0.25);padding:4px 0;font-size:8.5px;letter-spacing:0.3em;color:rgba(242,237,228,0.7);}
+.btn-add.lnk:hover,.btn-add.lnk.done{border-bottom-color:var(--oro);color:var(--oro);}
+.tienda-more{margin-top:64px;font-size:16px;}
+@media(max-width:600px){.prod-grid{gap:40px 14px;}.prod-name{font-size:16px;}.prod-info{padding-top:14px;}.prod-actions{padding:12px 0 0;}.prod-actions .btn-buy{font-size:8px;letter-spacing:0.22em;}.btn-add.lnk{font-size:8px;letter-spacing:0.2em;}.tienda-filtros{gap:22px;}.tienda-trust{font-size:7.5px;letter-spacing:0.26em;line-height:2;}}
+
+/* Telas más ligeras */
+.telas-s{padding-top:110px;padding-bottom:110px;}
+.casas-grid{margin-bottom:56px;}
+.otras-casas{margin-bottom:0;}
+/* Barra móvil discreta */
+@media(max-width:760px){.mbar{background:rgba(0,0,0,0.88);padding:6px 10px calc(6px + env(safe-area-inset-bottom));}.mbar a{padding:11px 6px;font-size:8.5px;letter-spacing:0.32em;}.mbar a.gold{background:transparent;color:var(--oro);border:1px solid rgba(201,168,76,0.55);}.mbar a.ghost{border-color:rgba(242,237,228,0.15);}}
 </style>
 </head>
 <body>
@@ -563,7 +622,7 @@ html{scroll-padding-top:76px;}
 
 <div class="nav-mob" id="navMob">
   <a href="#tienda" class="mob-shop" onclick="closeMob()">Tienda en Línea</a>
-  <a href="#legado" onclick="closeMob()">Legado</a>
+  <a href="#legado" onclick="closeMob()">La Casa</a>
   <a href="#telas" onclick="closeMob()">Nuestras Telas</a>
   <a href="#servicios" onclick="closeMob()">Servicios</a>
   <a href="#citas" onclick="closeMob()">Reservar Cita</a>
@@ -576,7 +635,7 @@ html{scroll-padding-top:76px;}
   </a>
   <ul class="nav-links">
     <li><a href="#tienda" class="nav-shop">Tienda</a></li>
-    <li><a href="#legado">Legado</a></li>
+    <li><a href="#legado">La Casa</a></li>
     <li><a href="#telas">Nuestras Telas</a></li>
     <li><a href="#servicios">Servicios</a></li>
     <li><a href="#citas">Reservar</a></li>
@@ -601,8 +660,9 @@ html{scroll-padding-top:76px;}
     <p class="hero-ey">Legado desde 1965 · Arte a la Medida</p>
     <p class="hero-tg">Un legado de valores en cada puntada</p>
     <div class="hero-ctas">
-      <a href="#tienda" class="btn-hero gold">Comprar en la Tienda</a>
-      <a href="#citas" class="btn-hero ghost">Agendar Cita</a>
+      <a href="#tienda" class="lnk-lux">Ver la Tienda</a>
+      <span class="lnk-sep"></span>
+      <a href="#citas" class="lnk-lux">Agendar Cita</a>
     </div>
     <p class="hero-sc">Descubrir</p>
   </div>
@@ -618,110 +678,54 @@ html{scroll-padding-top:76px;}
   </div>
 </div>
 
+<!-- LA CASA -->
+<section class="s casa-s" id="legado">
+  <div class="casa-grid">
+    <figure class="casa-foto r">
+      <img src="https://mexicanochingon.com/wp-content/uploads/2017/05/gilberto-ortiz-sastre-en-su-negocio.jpg" alt="Gilberto Ortíz Osorio en su taller" loading="lazy" decoding="async">
+      <figcaption>Gilberto Ortíz Osorio · Maestro Sastre</figcaption>
+    </figure>
+    <div class="casa-txt r" style="transition-delay:0.1s;">
+      <span class="ey">La Casa</span>
+      <h2 class="hl">Sastrería de legado, <em>hecha a mano</em></h2>
+      <p class="casa-lead">Desde 1965, cada pieza nace del mismo principio: oficio sin atajos, telas excepcionales y un trato reservado a pocos.</p>
+      <ol class="hitos">
+        <li><span class="hito-y">1965</span><div><strong>El origen</strong><p>De San Andrés Lagunas, Oaxaca, al Centro Histórico de la Ciudad de México. Un oficio aprendido puntada a puntada.</p></div></li>
+        <li><span class="hito-y">1973</span><div><strong>La Doña</strong><p>Primer sastre mexicano en vestir a María Félix, quien sólo confiaba en la alta costura francesa.</p></div></li>
+        <li><span class="hito-y">2012</span><div><strong>Savile Row</strong><p>Scabal lo reconoce en Londres entre los tres mejores sastres del mundo.</p></div></li>
+        <li><span class="hito-y">Hoy</span><div><strong>El legado continúa</strong><p>Sus hijos preservan el oficio como distribuidores certificados de Scabal, Loro Piana, Holland &amp; Sherry y Dormeuil.</p></div></li>
+      </ol>
+      <blockquote class="casa-q">“La honestidad tiene un premio, el éxito.”</blockquote>
+    </div>
+  </div>
+</section>
+
 <!-- TIENDA -->
 <section class="s tienda-s" id="tienda">
   <div class="tienda-hdr r">
     <span class="ey">Tienda en Línea</span>
-    <h2 class="hl">Piezas <em>exclusivas</em>, listas para ti</h2>
-    <p class="tienda-sub bt">Accesorios originales de las casas que vestimos a diario. Compra en un clic o arma tu carrito.</p>
-  </div>
-
-  <div class="trust r">
-    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="10" width="16" height="11" rx="1"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Pago seguro vía Shopify</span>
-    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>Piezas 100% originales</span>
-    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg>Atención personal por WhatsApp</span>
+    <h2 class="hl">Piezas <em>selectas</em></h2>
+    <p class="tienda-sub">Accesorios originales Scabal y Tweed Moon. Disponibilidad limitada.</p>
+    <p class="tienda-trust">Pago seguro vía Shopify &nbsp;·&nbsp; Atención personal por WhatsApp</p>
   </div>
 
   <div class="tienda-filtros r" id="filtros">
     <button class="t-filt active" data-f="todo">Todo</button>
     <button class="t-filt" data-f="Cinturones">Cinturones</button>
     <button class="t-filt" data-f="Gorras">Gorras</button>
-    <button class="t-filt" data-f="medida">A la Medida</button>
   </div>
 
   <div class="prod-grid" id="prodGrid"></div>
 
-  <p class="tienda-more r">¿Buscas una talla o pieza distinta? <a href="#" data-wa="Hola, me interesa una pieza de la tienda en línea.">Escríbenos por WhatsApp</a></p>
+  <p class="tienda-more r">¿Buscas una pieza a la medida? <a href="#citas">Agenda una cita</a> &nbsp;·&nbsp; <a href="#" data-wa="Hola, me interesa una pieza de la tienda en línea.">Escríbenos</a></p>
 </section>
 
-<!-- LEGADO -->
-<section class="s" id="legado" style="background:#000;">
-  <div class="legado-grid">
-    <div class="r">
-      <span class="ey">Nuestro Legado</span>
-      <h2 class="hl" style="font-size:clamp(30px,3.8vw,48px);margin-bottom:24px;">El sastre mexicano que conquistó <em>Savile Row</em></h2>
-      <p class="bt" style="margin-bottom:16px;">Gilberto Ortíz Osorio llegó a la Ciudad de México desde San Andrés Lagunas, Oaxaca — sin recursos, durmiendo bajo puentes del Centro Histórico. La fascinación que sintió al ver las sastrerías del barrio fue más fuerte que la adversidad. Décadas de disciplina, honestidad y amor sin reservas por el oficio lo llevaron al reconocimiento más alto de la sastrería mundial: la legendaria casa <strong style="color:var(--oro-s);">Scabal</strong> de Londres lo nombró entre los <strong style="color:var(--oro-s);">tres mejores sastres del mundo</strong>.</p>
-      <p class="bt">Su filosofía fue simple y exigente a la vez: calidad sin compromiso, honestidad ante todo. Esa mentalidad lo llevó desde un taller alemán de disciplina militar hasta las calles de Savile Row, vistiendo en el camino a <em>María Félix</em> —el primer mexicano en hacerlo— y a las figuras más importantes de México.</p>
-      <blockquote class="legado-q">
-        "La honestidad tiene un premio, el éxito."
-        <small>— Gilberto Ortíz Osorio · Maestro Sastre</small>
-      </blockquote>
-    </div>
-    <div class="stats r" style="transition-delay:0.12s;">
-      <div class="stat"><div class="stat-n">Top 3</div><div class="stat-l">Mejores Sastres del Mundo</div><div class="stat-d">Reconocimiento Scabal 2012, Londres — entre 52 participantes internacionales de todo el mundo.</div></div>
-      <div class="stat"><div class="stat-n">1965</div><div class="stat-l">Inicio del camino</div><div class="stat-d">De San Andrés Lagunas, Oaxaca al Centro Histórico de CDMX — y de ahí al mundo. Un camino forjado con trabajo y carácter.</div></div>
-      <div class="stat"><div class="stat-n">60+</div><div class="stat-l">Años de legado vivo</div><div class="stat-d">Lo que él construyó no terminó con él — vive en nosotros, sus hijos, en cada traje y en cada decisión que tomamos.</div></div>
-      <div class="rec">
-        <span class="ey">Scabal · Londres · 2012</span>
-        <p>John Peter Thiessen, dueño de <strong>Scabal</strong>, invitó a Gilberto a recibir su distinción. En Savile Row conoció a <strong>Richard Anderson</strong>, sastre de la Reina Isabel II.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="foto-full-wrap r">
-  <img class="foto-full" src="https://mexicanochingon.com/wp-content/uploads/2017/05/gilberto-ortiz-sastre-en-su-negocio.jpg" alt="Gilberto Ortíz en su sastrería" loading="lazy" decoding="async">
-  <div class="foto-full-cap"><p>Gilberto Ortíz Osorio en su taller — décadas de oficio, una sola filosofía.</p></div>
-</div>
-
-<!-- SCABAL BANNER -->
-<div class="s-sm scabal r">
-  <span class="ey" style="display:block;text-align:center;margin-bottom:12px;">Casa Scabal · Londres &amp; Bruselas · 2012</span>
-  <h2 class="hl">Reconocido entre los <em>tres mejores</em> sastres del mundo</h2>
-  <div class="peers">
-    <div class="peer gold"><div class="peer-n">Gilberto Ortíz</div><div class="peer-d">México · Gilberto Ortíz e Hijos</div></div>
-    <div class="peer"><div class="peer-n">Richard Anderson</div><div class="peer-d">Reino Unido · Sastre de la Reina Isabel II</div></div>
-    <div class="peer"><div class="peer-n">Corneliani</div><div class="peer-d">Italia · Casa de Moda Italiana</div></div>
-  </div>
-</div>
-
-<!-- FOTOS 3 -->
+<!-- FOTOS -->
 <div class="fotos-3">
   <div class="fi r"><img src="https://mexicanochingon.com/wp-content/uploads/2017/05/confeccion-del-sastre-gilberto-ortiz.jpg" alt="Confección a mano" loading="lazy" decoding="async"><div class="fi-cap">El arte del hilvanado</div></div>
   <div class="fi r" style="transition-delay:0.1s;"><img src="https://mexicanochingon.com/wp-content/uploads/2017/05/confeccion-de-trajes-de-gilberto-ortiz.jpg" alt="Confección" loading="lazy" decoding="async"><div class="fi-cap">Confección de trajes</div></div>
   <div class="fi r" style="transition-delay:0.2s;"><img src="https://mexicanochingon.com/wp-content/uploads/2017/05/telas-scabal-del-sastre-gilberto-ortiz.jpg" alt="Telas Scabal" loading="lazy" decoding="async"><div class="fi-cap">Colección de telas</div></div>
 </div>
-
-<!-- CTA 1 -->
-<div class="cta-bloque r">
-  <p class="cta-bloque-sub">Cada traje, una obra singular</p>
-  <a href="#citas" class="cta-gold-btn">Comenzar mi Experiencia</a>
-</div>
-
-<div class="foto-full-wrap r">
-  <img class="foto-full" src="https://mexicanochingon.com/wp-content/uploads/2017/05/tela-scabal-de-sastre-gilberto-ortiz.jpg" alt="Telas exclusivas" loading="lazy" style="object-position:center 40%;">
-  <div class="foto-full-cap"><p>Telas exclusivas — directo desde las casas más prestigiosas del mundo.</p></div>
-</div>
-
-<!-- CONTINUACIÓN LEGADO -->
-<section class="s cont-s" id="legado-cont">
-  <div class="cont-grid">
-    <div class="cont-img-wrap r">
-      <img class="cont-img" src="https://mexicanochingon.com/wp-content/uploads/2017/05/sastre-gilberto-ortiz-e-hijos.jpg" alt="Gilberto Ortíz con sus hijos" loading="lazy" decoding="async">
-      <div class="cont-img-badge">
-        <span class="bt-t">Distribuidores Oficiales</span>
-        <span class="bt-s">Scabal · Loro Piana · H&amp;S · AFG · Dormeuil</span>
-      </div>
-    </div>
-    <div class="r" style="transition-delay:0.12s;">
-      <span class="ey">Gilberto Ortíz e Hijos · Hoy</span>
-      <h2 class="hl" style="font-size:clamp(28px,3.5vw,46px);margin-bottom:22px;">No vendemos trajes. Preservamos <em>un legado</em>.</h2>
-      <p class="bt" style="margin-bottom:18px;">Lo que Gilberto Ortíz construyó con décadas de sacrificio, disciplina y honestidad no terminó con él — vive en cada uno de nosotros. Aprendimos el oficio bajo sus manos: a reconocer una tela excepcional, a entender que cada puntada tiene un significado, a tratar cada encargo como si fuera el más importante de la vida.</p>
-      <p class="bt" style="margin-bottom:18px;">Hoy somos <strong style="color:var(--oro-s);">distribuidores certificados y colaboradores oficiales</strong> de las casas más prestigiosas del mundo: <strong style="color:var(--oro-s);">Scabal, Loro Piana, Holland &amp; Sherry, AFG Esclusiva per Voi</strong> y <strong style="color:var(--oro-s);">Dormeuil</strong>. Una alianza que habla de décadas de confianza mutua y excelencia compartida.</p>
-      <p class="bt">Gilberto Ortíz e Hijos no es una sastrería. Es la prueba de que los valores verdaderos trascienden el tiempo.</p>
-    </div>
-  </div>
-</section>
 
 <!-- ============================
      SECCIÓN NUESTRAS TELAS
@@ -757,54 +761,6 @@ html{scroll-padding-top:76px;}
     </div>
   </div>
 
-  <!-- TARJETAS RESUMEN — 4 CASAS PRINCIPALES -->
-  <div class="casas-detalle">
-    <div class="casa-card r">
-      <div class="casa-card-hdr">
-        <div class="casa-card-logo"><svg viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg"><text x="100" y="38" text-anchor="middle" font-family="Cinzel, serif" font-size="22" font-weight="900" fill="currentColor" letter-spacing="6">SCABAL</text><text x="100" y="52" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="8" fill="currentColor" letter-spacing="3" opacity="0.6">LONDON · BRUSSELS</text></svg></div>
-        <div class="casa-card-año">Londres · Bruselas</div>
-      </div>
-      <span class="casa-card-tag">La Casa del Legado</span>
-      <h3>Scabal — el reconocimiento que cambió todo</h3>
-      <p class="casa-card-desc">La casa que coronó a Gilberto Ortíz entre los tres mejores sastres del mundo. Maestros de Huddersfield, dominan el arte de transformar fibras nobles en telas de distinción absoluta.</p>
-      <div class="casa-card-feat"><span class="feat-tag gold">Super 200's</span><span class="feat-tag">Lana virgen</span><span class="feat-tag">Cashmere</span><span class="feat-tag">Savile Row</span></div>
-      <button class="casa-card-btn" onclick="openModal('m-scabal')">Leer más →</button>
-    </div>
-    <div class="casa-card r" style="transition-delay:0.08s;">
-      <div class="casa-card-hdr">
-        <div class="casa-card-logo"><svg viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg"><text x="100" y="36" text-anchor="middle" font-family="Cinzel, serif" font-size="26" font-weight="900" fill="currentColor" letter-spacing="8">ALUMO</text><text x="100" y="52" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="8" fill="currentColor" letter-spacing="3" opacity="0.6">HERISAU · SWITZERLAND · 1845</text></svg></div>
-        <div class="casa-card-año">Herisau · Suiza</div>
-      </div>
-      <span class="casa-card-tag">El Algodón Suizo Perfecto</span>
-      <h3>Alumo — camisería de élite desde los Alpes suizos</h3>
-      <p class="casa-card-desc">Fundada en 1845 en Herisau, Suiza. Referente mundial absoluto en telas para camisería de lujo. Sus algodones egipcios e italianos, tejidos con precisión suiza, son la elección de las mejores camiserías del mundo.</p>
-      <div class="casa-card-feat"><span class="feat-tag gold">Algodón egipcio</span><span class="feat-tag">Popelín suizo</span><span class="feat-tag">Twill premium</span><span class="feat-tag">180+ hilos</span></div>
-      <button class="casa-card-btn" onclick="openModal('m-alumo')">Leer más →</button>
-    </div>
-    <div class="casa-card r" style="transition-delay:0.16s;">
-      <div class="casa-card-hdr">
-        <div class="casa-card-logo"><svg viewBox="0 0 240 60" xmlns="http://www.w3.org/2000/svg"><text x="120" y="32" text-anchor="middle" font-family="Cinzel, serif" font-size="16" font-weight="600" fill="currentColor" letter-spacing="3">HOLLAND &amp; SHERRY</text><text x="120" y="48" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="8" fill="currentColor" letter-spacing="3" opacity="0.6">SAVILE ROW · LONDON · 1836</text></svg></div>
-        <div class="casa-card-año">Savile Row · 1836</div>
-      </div>
-      <span class="casa-card-tag">La Tradición Inglesa</span>
-      <h3>Holland &amp; Sherry — casi 200 años en Savile Row</h3>
-      <p class="casa-card-desc">Fundada en 1836. La última casa de mercaderes de Golden Square aún en operación. Proveedor predilecto de los sastres más exclusivos de Londres y referente de la sastrería mundial.</p>
-      <div class="casa-card-feat"><span class="feat-tag gold">Super 200's cashmere</span><span class="feat-tag">Vicuña pura</span><span class="feat-tag">Tweeds escoceses</span></div>
-      <button class="casa-card-btn" onclick="openModal('m-hs')">Leer más →</button>
-    </div>
-    <div class="casa-card r" style="transition-delay:0.24s;">
-      <div class="casa-card-hdr">
-        <div class="casa-card-logo"><svg viewBox="0 0 220 60" xmlns="http://www.w3.org/2000/svg"><text x="110" y="32" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="22" font-style="italic" font-weight="400" fill="currentColor" letter-spacing="1">Loro Piana</text><text x="110" y="48" text-anchor="middle" font-family="Cinzel, serif" font-size="7" fill="currentColor" letter-spacing="4" opacity="0.6">QUARONA · ITALIA · 1924</text></svg></div>
-        <div class="casa-card-año">Quarona · Italia</div>
-      </div>
-      <span class="casa-card-tag">La Cumbre del Lujo Silencioso</span>
-      <h3>Loro Piana — la realeza del cashmere y la vicuña</h3>
-      <p class="casa-card-desc">Casa italiana fundada en 1924, referente mundial del "quiet luxury". Únicos con derechos exclusivos para procesar vicuña — la fibra más rara del planeta — directamente de los Andes peruanos.</p>
-      <div class="casa-card-feat"><span class="feat-tag gold">Vicuña</span><span class="feat-tag">Baby Cashmere</span><span class="feat-tag">Merino extrafino</span></div>
-      <button class="casa-card-btn" onclick="openModal('m-loro')">Leer más →</button>
-    </div>
-  </div>
-
   <!-- OTRAS CASAS -->
   <div class="otras-casas r">
     <div class="otras-casas-hdr">
@@ -828,38 +784,6 @@ html{scroll-padding-top:76px;}
     </div>
   </div>
 
-  <!-- TEJIDOS -->
-  <div class="tejidos-wrap">
-    <div class="tejidos-hdr r">
-      <span class="ey">Materiales Nobles</span>
-      <h3>Los <em style="color:var(--oro);font-style:italic;">tejidos</em> que trabajamos</h3>
-      <p>Cada fibra, seleccionada con el rigor que distingue a una verdadera sastrería de legado.</p>
-    </div>
-    <div class="tejidos-grid r">
-      <div class="tej"><div class="tej-icon">C</div><div class="tej-name">Cashmere</div><div class="tej-desc">La fibra más noble del mundo. Suavidad inigualable y caída perfecta para piezas que se sienten en cada movimiento.</div></div>
-      <div class="tej"><div class="tej-icon">L</div><div class="tej-name">Lino</div><div class="tej-desc">Fresco, ligero y elegante. La elección para climas cálidos sin perder un solo grado de sofisticación.</div></div>
-      <div class="tej"><div class="tej-icon">A</div><div class="tej-name">Algodón 100%</div><div class="tej-desc">Camisería de la más alta gama. Algodones egipcios y peruanos para una transpirabilidad sin compromiso.</div></div>
-      <div class="tej"><div class="tej-icon">W</div><div class="tej-name">Lana</div><div class="tej-desc">Desde la lana virgen tradicional hasta merinos extrafinos. La base de toda gran sastrería.</div></div>
-      <div class="tej"><div class="tej-icon">S</div><div class="tej-name">Seda</div><div class="tej-desc">El brillo natural y la caída fluida que ningún sintético puede imitar. Para corbatería y forros exclusivos.</div></div>
-      <div class="tej"><div class="tej-icon">M</div><div class="tej-name">Cashmerello</div><div class="tej-desc">Mezcla italiana exclusiva — la suavidad del cashmere combinada con la durabilidad de la lana fina.</div></div>
-    </div>
-  </div>
-
-  <!-- SUPERS -->
-  <div class="supers r">
-    <span class="ey">Finura del hilado</span>
-    <h3>Manejamos desde <em style="color:var(--oro);font-style:italic;">Super 100's</em> hasta <em style="color:var(--oro);font-style:italic;">Super 200's</em></h3>
-    <div class="supers-track">
-      <div class="super-n">S'100<span class="lab">Clásico</span></div>
-      <div class="super-n">S'120<span class="lab">Premium</span></div>
-      <div class="super-n">S'130<span class="lab">Refinado</span></div>
-      <div class="super-n">S'150<span class="lab">Lujo</span></div>
-      <div class="super-n">S'170<span class="lab">Excepcional</span></div>
-      <div class="super-n">S'180<span class="lab">Exclusivo</span></div>
-      <div class="super-n">S'200<span class="lab">Élite</span></div>
-    </div>
-    <p class="supers-note">El número "Super" indica la finura del hilo de lana — entre mayor el número, más fino y suave el tejido. Reservado para los conocedores que exigen lo más selecto.</p>
-  </div>
 </section>
 
 <!-- MODALES -->
@@ -1081,12 +1005,6 @@ html{scroll-padding-top:76px;}
     <span class="cli star">Un ex-presidente de México</span>
   </div>
 </section>
-
-<!-- CTA 2 -->
-<div class="cta-bloque cta-bloque-dark r">
-  <p class="cta-bloque-sub">Un traje hecho para ti, con las mejores telas del mundo</p>
-  <a href="#citas" class="cta-gold-btn">Crear mi Pieza Única</a>
-</div>
 
 <!-- SERVICIOS -->
 <section class="s svc-s" id="servicios">
@@ -1555,20 +1473,13 @@ function renderGrid() {
       <div class="prod-info">
         <span class="prod-tela">${esc(p.casa)}</span>
         <h3 class="prod-name"><a data-act="ver" data-id="${p.id}">${esc(p.titulo)}</a></h3>
-        <p class="prod-meta">${esc(p.resumen)}</p>
         <div class="prod-price">${fmt(p.precio)}</div>
       </div>
       <div class="prod-actions">
         <button class="btn-buy" data-act="comprar" data-id="${p.id}">Comprar ahora</button>
-        <button class="btn-add" data-act="agregar" data-id="${p.id}">Agregar al carrito</button>
+        <button class="btn-add lnk" data-act="agregar" data-id="${p.id}">Agregar al carrito</button>
       </div>
-    </article>`).join('') + `
-    <article class="prod prod-custom r" data-cat="medida">
-      <span class="ey" style="margin:0;">Sastrería a la Medida</span>
-      <h3>Trajes y camisas <em>hechos para ti</em></h3>
-      <p>Scabal, Loro Piana, Holland &amp; Sherry, Alumo y más. Te asesoramos sin costo y cotizamos tu pieza.</p>
-      <a href="#citas" class="btn-buy" style="max-width:260px;">Agendar cita</a>
-    </article>`;
+    </article>`).join('');
   observeReveal(grid);
 }
 renderGrid();
