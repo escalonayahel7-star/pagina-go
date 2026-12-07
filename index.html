@@ -37,6 +37,7 @@
 <link rel="preload" as="image" href="img/hero-poster.jpg" fetchpriority="high">
 <link rel="preload" as="image" href="img/logo.webp" type="image/webp">
 <link rel="preconnect" href="https://player.vimeo.com">
+<link rel="preload" href="https://player.vimeo.com/api/player.js" as="script">
 <link rel="preconnect" href="https://i.vimeocdn.com">
 <link rel="preconnect" href="https://f.vimeocdn.com">
 <link rel="preconnect" href="https://vod-adaptive-ak.vimeocdn.com">
@@ -557,6 +558,7 @@ html{scroll-padding-top:76px;}
 
 
 
+
 /* =====================  v3 — MINIMALISMO DE LUJO  ===================== */
 /* Hero: enlaces finos, como el diseño original */
 .hero-ctas{gap:26px;align-items:center;margin-top:34px;}
@@ -617,6 +619,8 @@ html{scroll-padding-top:76px;}
 /* Logo del inicio más discreto */
 .hero-logo{width:clamp(190px,24vw,320px);}
 @media(max-width:768px){.hero-logo{width:min(60vw,240px);}}
+/* Aparición más rápida del video */
+.hero-vid iframe,.hero-vid video{transition:opacity 0.7s ease;}
 </style>
 </head>
 <body>
@@ -656,7 +660,7 @@ html{scroll-padding-top:76px;}
 
 <!-- HERO -->
 <section class="hero" id="inicio">
-  <div class="hero-vid" id="heroVid" aria-hidden="true"></div>
+  <div class="hero-vid" id="heroVid" aria-hidden="true"><iframe src="https://player.vimeo.com/video/1202302294?background=1&amp;autoplay=1&amp;loop=1&amp;muted=1&amp;autopause=0&amp;byline=0&amp;title=0&amp;portrait=0&amp;playsinline=1&amp;dnt=1" allow="autoplay; fullscreen; picture-in-picture" title="Video de fondo" tabindex="-1" playsinline fetchpriority="high"></iframe></div>
   <div class="hero-ov"></div>
   <div class="hero-cr"><span class="tl"></span><span class="tr"></span><span class="bl"></span><span class="br"></span></div>
   <div class="hero-cnt">
@@ -1336,11 +1340,12 @@ document.getElementById('yr').textContent = new Date().getFullYear();
   let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(size, 150); }, { passive: true });
 
   const saveData = navigator.connection && navigator.connection.saveData;
-  if (saveData) return; // con ahorro de datos se queda la imagen de portada
+  if (saveData) { box.innerHTML = ''; return; } // con ahorro de datos se queda la imagen de portada
 
   function setPlaying(on) { box.classList.toggle('playing', on); }
 
   if (CONFIG.heroMp4) {
+    box.innerHTML = '';
     /* ---- Video propio (MP4): la opción más estable ---- */
     const v = document.createElement('video');
     Object.assign(v, { muted: true, defaultMuted: true, loop: true, playsInline: true, autoplay: true, preload: 'auto' });
@@ -1357,7 +1362,9 @@ document.getElementById('yr').textContent = new Date().getFullYear();
   }
 
   function vimeo() {
-    const f = document.createElement('iframe');
+    let f = box.querySelector('iframe');
+    if (!f) {
+    f = document.createElement('iframe');
     f.src = 'https://player.vimeo.com/video/' + CONFIG.vimeoId +
       '?background=1&autoplay=1&loop=1&muted=1&autopause=0&byline=0&title=0&portrait=0&playsinline=1&dnt=1';
     f.allow = 'autoplay; fullscreen; picture-in-picture';
@@ -1365,6 +1372,7 @@ document.getElementById('yr').textContent = new Date().getFullYear();
     f.setAttribute('playsinline', '');
     f.tabIndex = -1;
     box.appendChild(f);
+    }
 
     const s = document.createElement('script');
     s.src = 'https://player.vimeo.com/api/player.js';
