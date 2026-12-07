@@ -559,6 +559,7 @@ html{scroll-padding-top:76px;}
 
 
 
+
 /* =====================  v3 — MINIMALISMO DE LUJO  ===================== */
 /* Hero: enlaces finos, como el diseño original */
 .hero-ctas{gap:26px;align-items:center;margin-top:34px;}
@@ -621,6 +622,50 @@ html{scroll-padding-top:76px;}
 @media(max-width:768px){.hero-logo{width:min(60vw,240px);}}
 /* Aparición más rápida del video */
 .hero-vid iframe,.hero-vid video{transition:opacity 0.7s ease;}
+
+/* =====================  v4 — EL HILO: ORIGEN · LONDRES · LEGADO  ===================== */
+.casa-s{padding-top:120px;padding-bottom:110px;}
+.hilo-hdr{text-align:center;max-width:820px;margin:0 auto 70px;}
+.hilo-hdr h2{font-size:clamp(32px,4.2vw,56px);line-height:1.12;margin-bottom:20px;text-wrap:balance;}
+.hilo-hdr .casa-lead{margin:0 auto;max-width:560px;}
+
+.hilo{display:grid;grid-template-columns:1fr minmax(180px,0.9fr) 1fr;gap:28px;align-items:center;max-width:1120px;margin:0 auto 96px;}
+.hilo-pt{text-align:center;padding:10px 6px;}
+.hilo-y{display:block;font-family:'Cinzel',serif;font-weight:900;font-size:clamp(46px,5vw,70px);line-height:1;color:var(--oro);letter-spacing:0.02em;}
+.hilo-lugar{display:block;margin-top:10px;font-family:'Cinzel',serif;font-size:9px;letter-spacing:0.5em;text-transform:uppercase;color:rgba(242,237,228,0.55);}
+.hilo-pt h3{font-family:'Cormorant Garamond',serif;font-weight:300;font-style:italic;font-size:26px;margin:22px 0 12px;color:var(--blanco);}
+.hilo-pt p{font-size:17px;line-height:1.75;color:var(--texto);max-width:340px;margin:0 auto;}
+.hilo-pt p strong{color:var(--oro-s);font-weight:400;}
+
+.hilo-mid{position:relative;display:flex;justify-content:center;gap:26px;padding:56px 0;color:var(--oro);}
+.hilo-svg{position:absolute;left:-14px;right:-14px;top:50%;width:calc(100% + 28px);height:60px;transform:translateY(-50%);opacity:0.75;}
+.hilo-svg path{stroke-dashoffset:400;animation:cose 2.4s cubic-bezier(0.4,0,0.2,1) forwards paused;}
+.hilo.in .hilo-svg path{animation-play-state:running;}
+@keyframes cose{to{stroke-dashoffset:0;}}
+.hilo-dato{position:relative;z-index:1;background:#000;padding:8px 12px;text-align:center;}
+.hilo-dato strong{display:block;font-family:'Cinzel',serif;font-weight:400;font-size:20px;color:var(--oro-s);letter-spacing:0.06em;}
+.hilo-dato span{display:block;margin-top:4px;font-family:'Cinzel',serif;font-size:7.5px;letter-spacing:0.4em;text-transform:uppercase;color:rgba(242,237,228,0.45);}
+
+.legado-hilo{display:grid;grid-template-columns:0.85fr 1.15fr;gap:72px;align-items:center;max-width:1060px;margin:0 auto;padding-top:80px;border-top:1px solid var(--dim);}
+.legado-foto img{width:100%;aspect-ratio:5/4;object-fit:cover;filter:grayscale(0.2) brightness(0.86) contrast(1.05);outline:1px solid rgba(201,168,76,0.3);outline-offset:-12px;}
+.legado-txt .hilo-y{font-size:clamp(34px,3.4vw,46px);}
+.legado-txt h3{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(28px,3vw,40px);margin:14px 0 16px;}
+.legado-txt p{font-size:18px;line-height:1.8;color:rgba(242,237,228,0.72);margin-bottom:26px;}
+.legado-datos{list-style:none;border-top:1px solid var(--dim);}
+.legado-datos li{padding:12px 0 12px 22px;border-bottom:1px solid var(--dim);font-size:15.5px;color:var(--texto);position:relative;}
+.legado-datos li::before{content:'✦';position:absolute;left:0;top:13px;font-size:9px;color:var(--oro);}
+
+@media(max-width:860px){
+  .casa-s{padding-top:76px;padding-bottom:72px;}
+  .hilo-hdr{margin-bottom:44px;}
+  .hilo{grid-template-columns:1fr;gap:0;margin-bottom:64px;}
+  .hilo-mid{flex-direction:row;padding:44px 0;}
+  .hilo-svg{left:50%;top:0;width:60px;height:100%;transform:translateX(-50%) rotate(0deg);}
+  .hilo-svg{display:none;}
+  .hilo-mid::before{content:'';position:absolute;left:50%;top:0;bottom:0;border-left:1.4px dashed rgba(201,168,76,0.7);}
+  .legado-hilo{grid-template-columns:1fr;gap:34px;padding-top:56px;}
+}
+@media(prefers-reduced-motion:reduce){.hilo-svg path{animation:none;stroke-dashoffset:0;}}
 </style>
 </head>
 <body>
@@ -688,22 +733,49 @@ html{scroll-padding-top:76px;}
 
 <!-- LA CASA -->
 <section class="s casa-s" id="legado">
-  <div class="casa-grid">
-    <figure class="casa-foto r">
-      <img src="https://mexicanochingon.com/wp-content/uploads/2017/05/gilberto-ortiz-sastre-en-su-negocio.jpg" alt="Gilberto Ortíz Osorio en su taller" loading="lazy" decoding="async">
-      <figcaption>Gilberto Ortíz Osorio · Maestro Sastre</figcaption>
+  <div class="hilo-hdr r">
+    <span class="ey">La Casa · 1965 — Hoy</span>
+    <h2 class="hl">De un puente del Centro Histórico <em>a Savile Row</em></h2>
+    <p class="casa-lead">Una sola aguja, un solo principio: la honestidad tiene un premio, el éxito.</p>
+  </div>
+
+  <div class="hilo r">
+    <div class="hilo-pt">
+      <span class="hilo-y">1965</span>
+      <span class="hilo-lugar">Ciudad de México</span>
+      <h3>El origen</h3>
+      <p>Llegó desde San Andrés Lagunas, Oaxaca, sin zapatos y durmiendo bajo los puentes del Centro Histórico. Lo único que traía era la voluntad de aprender.</p>
+    </div>
+
+    <div class="hilo-mid" aria-hidden="true">
+      <svg class="hilo-svg" viewBox="0 0 400 60" preserveAspectRatio="none">
+        <path d="M0 30 C 100 -4, 300 64, 400 30" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="7 6"/>
+      </svg>
+      <div class="hilo-dato"><strong>47</strong><span>años</span></div>
+      <div class="hilo-dato"><strong>8,900</strong><span>kilómetros</span></div>
+    </div>
+
+    <div class="hilo-pt">
+      <span class="hilo-y">2012</span>
+      <span class="hilo-lugar">Londres</span>
+      <h3>La consagración</h3>
+      <p>Scabal lo eligió entre 52 maestros del mundo como uno de los <strong>tres mejores sastres</strong>. En Savile Row conoció a Richard Anderson, sastre de la Reina Isabel II.</p>
+    </div>
+  </div>
+
+  <div class="legado-hilo r">
+    <figure class="legado-foto">
+      <img src="https://mexicanochingon.com/wp-content/uploads/2017/05/sastre-gilberto-ortiz-e-hijos.jpg" alt="Gilberto Ortíz con sus hijos" loading="lazy" decoding="async">
     </figure>
-    <div class="casa-txt r" style="transition-delay:0.1s;">
-      <span class="ey">La Casa</span>
-      <h2 class="hl">Sastrería de legado, <em>hecha a mano</em></h2>
-      <p class="casa-lead">Desde 1965, cada pieza nace del mismo principio: oficio sin atajos, telas excepcionales y un trato reservado a pocos.</p>
-      <ol class="hitos">
-        <li><span class="hito-y">1965</span><div><strong>El origen</strong><p>De San Andrés Lagunas, Oaxaca, al Centro Histórico de la Ciudad de México. Un oficio aprendido puntada a puntada.</p></div></li>
-        <li><span class="hito-y">1973</span><div><strong>La Doña</strong><p>Primer sastre mexicano en vestir a María Félix, quien sólo confiaba en la alta costura francesa.</p></div></li>
-        <li><span class="hito-y">2012</span><div><strong>Savile Row</strong><p>Scabal lo reconoce en Londres entre los tres mejores sastres del mundo.</p></div></li>
-        <li><span class="hito-y">Hoy</span><div><strong>El legado continúa</strong><p>Sus hijos preservan el oficio como distribuidores certificados de Scabal, Loro Piana, Holland &amp; Sherry y Dormeuil.</p></div></li>
-      </ol>
-      <blockquote class="casa-q">“La honestidad tiene un premio, el éxito.”</blockquote>
+    <div class="legado-txt">
+      <span class="hilo-y">Hoy</span>
+      <h3>El hilo continúa</h3>
+      <p>Nunca guardó el oficio para sí. Lo enseñó a sus hijos con la misma exigencia con la que él lo aprendió, y hoy ellos sostienen la aguja y el nombre.</p>
+      <ul class="legado-datos">
+        <li>Maestro sastre a los 19 años</li>
+        <li>Primer mexicano en vestir a María Félix</li>
+        <li>Distribuidores certificados de Scabal, Loro Piana, Holland &amp; Sherry y Dormeuil</li>
+      </ul>
     </div>
   </div>
 </section>
