@@ -560,6 +560,8 @@ html{scroll-padding-top:76px;}
 
 
 
+
+
 /* =====================  v3 — MINIMALISMO DE LUJO  ===================== */
 /* Hero: enlaces finos, como el diseño original */
 .hero-ctas{gap:26px;align-items:center;margin-top:34px;}
@@ -666,6 +668,57 @@ html{scroll-padding-top:76px;}
   .legado-hilo{grid-template-columns:1fr;gap:34px;padding-top:56px;}
 }
 @media(prefers-reduced-motion:reduce){.hilo-svg path{animation:none;stroke-dashoffset:0;}}
+
+/* =====================  v5 — NARRATIVA ORIGINAL EN LA NUEVA DISTRIBUCIÓN  ===================== */
+.hilo-hdr{max-width:860px;margin-bottom:84px;}
+.hilo-hdr h2{font-size:clamp(32px,4vw,52px);margin-bottom:28px;}
+.hilo-hdr .bt{font-size:18.5px;line-height:1.9;margin-bottom:16px;}
+.hilo-hdr .bt strong{color:var(--oro-s);font-weight:400;}
+.hilo-pt h3{font-size:24px;}
+
+/* Las puntadas del camino */
+.puntadas{max-width:1120px;margin:0 auto 96px;}
+.puntadas-ey{display:block;text-align:center;margin-bottom:34px;}
+.puntadas-grid{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px dashed rgba(201,168,76,0.35);}
+.puntadas-grid li{padding:28px 22px 6px;position:relative;}
+.puntadas-grid li::before{content:'';position:absolute;top:-4px;left:22px;width:7px;height:7px;border-radius:50%;background:#000;border:1px solid var(--oro);}
+.puntadas-grid li+li{border-left:1px solid var(--dim);}
+.pt-y{display:block;font-family:'Cinzel',serif;font-size:13px;letter-spacing:0.18em;color:var(--oro);margin-bottom:10px;}
+.puntadas-grid h4{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:20px;line-height:1.25;margin-bottom:10px;color:var(--blanco);}
+.puntadas-grid p{font-size:15.5px;line-height:1.75;color:var(--texto);}
+
+/* El reconocimiento */
+.recon{max-width:1000px;margin:0 auto 100px;text-align:center;padding:56px 0 0;border-top:1px solid var(--dim);}
+.recon h3{font-size:clamp(24px,3vw,40px);margin-top:4px;}
+.recon .peers{margin-top:36px;}
+.recon-nota{max-width:640px;margin:28px auto 0;font-size:16px;line-height:1.8;color:var(--texto);}
+.recon-nota strong{color:var(--oro-s);font-weight:400;}
+
+/* Hoy */
+.legado-hilo{align-items:start;}
+.legado-foto{position:relative;}
+.legado-foto img{aspect-ratio:4/5;}
+.legado-foto .cont-img-badge{bottom:24px;right:24px;}
+.legado-txt h3.hl{font-size:clamp(28px,3.2vw,44px);line-height:1.15;margin:0 0 22px;}
+.legado-txt p{font-size:18px;line-height:1.85;color:var(--texto);margin-bottom:18px;}
+.legado-txt p strong{color:var(--oro-s);font-weight:400;}
+.legado-txt .legado-q{margin-top:28px;}
+
+@media(max-width:980px){.puntadas-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.puntadas-grid li:nth-child(3){border-left:none;}}
+@media(max-width:860px){
+  .hilo-hdr{margin-bottom:48px;}
+  .hilo-hdr .bt{font-size:17px;text-align:left;}
+  .puntadas{margin-bottom:64px;}
+  .recon{margin-bottom:64px;padding-top:44px;}
+  .legado-foto img{aspect-ratio:4/3;}
+}
+@media(max-width:560px){
+  .puntadas-grid{grid-template-columns:1fr;border-top:none;border-left:1px dashed rgba(201,168,76,0.35);margin-left:6px;}
+  .puntadas-grid li{padding:0 0 30px 26px;border-left:none!important;}
+  .puntadas-grid li::before{top:4px;left:-4px;}
+}
+/* Telas completas: espaciado original */
+.casas-grid{margin-bottom:80px;}.otras-casas{margin-bottom:80px;}
 </style>
 </head>
 <body>
@@ -731,20 +784,22 @@ html{scroll-padding-top:76px;}
   </div>
 </div>
 
-<!-- LA CASA -->
+<!-- NUESTRO LEGADO -->
 <section class="s casa-s" id="legado">
   <div class="hilo-hdr r">
-    <span class="ey">La Casa · 1965 — Hoy</span>
-    <h2 class="hl">De un puente del Centro Histórico <em>a Savile Row</em></h2>
-    <p class="casa-lead">Una sola aguja, un solo principio: la honestidad tiene un premio, el éxito.</p>
+    <span class="ey">Nuestro Legado</span>
+    <h2 class="hl">El sastre mexicano que conquistó <em>Savile Row</em></h2>
+    <p class="bt">Gilberto Ortíz Osorio llegó a la Ciudad de México desde San Andrés Lagunas, Oaxaca — sin recursos, durmiendo bajo puentes del Centro Histórico. La fascinación que sintió al ver las sastrerías del barrio fue más fuerte que la adversidad. Décadas de disciplina, honestidad y amor sin reservas por el oficio lo llevaron al reconocimiento más alto de la sastrería mundial: la legendaria casa <strong>Scabal</strong> de Londres lo nombró entre los <strong>tres mejores sastres del mundo</strong>.</p>
+    <p class="bt">Su filosofía fue simple y exigente a la vez: calidad sin compromiso, honestidad ante todo. Esa mentalidad lo llevó desde un taller alemán de disciplina militar hasta las calles de Savile Row, vistiendo en el camino a <em>María Félix</em> —el primer mexicano en hacerlo— y a las figuras más importantes de México.</p>
   </div>
 
+  <!-- El hilo: del origen a Londres -->
   <div class="hilo r">
     <div class="hilo-pt">
       <span class="hilo-y">1965</span>
       <span class="hilo-lugar">Ciudad de México</span>
-      <h3>El origen</h3>
-      <p>Llegó desde San Andrés Lagunas, Oaxaca, sin zapatos y durmiendo bajo los puentes del Centro Histórico. Lo único que traía era la voluntad de aprender.</p>
+      <h3>El Inicio de Todo</h3>
+      <p>Desde San Andrés Lagunas, Oaxaca, llega a CDMX sin nada. Duerme bajo puentes del Centro Histórico. La elegancia que ve en las sastrerías del barrio se convierte en su norte.</p>
     </div>
 
     <div class="hilo-mid" aria-hidden="true">
@@ -758,24 +813,53 @@ html{scroll-padding-top:76px;}
     <div class="hilo-pt">
       <span class="hilo-y">2012</span>
       <span class="hilo-lugar">Londres</span>
-      <h3>La consagración</h3>
-      <p>Scabal lo eligió entre 52 maestros del mundo como uno de los <strong>tres mejores sastres</strong>. En Savile Row conoció a Richard Anderson, sastre de la Reina Isabel II.</p>
+      <h3>Savile Row: Top 3 del Mundo</h3>
+      <p>Scabal lo convoca a Londres junto a 52 maestros de todo el mundo. Sale reconocido entre los tres mejores. <strong>El único latinoamericano en la historia con ese honor.</strong></p>
     </div>
   </div>
 
+  <!-- Las puntadas del camino -->
+  <div class="puntadas r">
+    <span class="ey puntadas-ey">Las puntadas del camino</span>
+    <ol class="puntadas-grid">
+      <li><span class="pt-y">1966</span><h4>La Escuela de la Disciplina</h4><p>El maestro alemán Jorge Shoerer lo toma como aprendiz. Seis años de formación con rigor europeo que moldean su carácter y su exigencia para siempre.</p></li>
+      <li><span class="pt-y">1972</span><h4>Maestro Sastre a los 19 Años</h4><p>Obtiene el título a los 19. El español Alberto Poo Collado le abre las puertas a la clientela de más alto nivel en México.</p></li>
+      <li><span class="pt-y">1973</span><h4>El Primer Mexicano en Vestir a María Félix</h4><p>La Doña solo aceptaba diseñadores franceses como Christian Dior. Gilberto rompió esa barrera — el primer sastre mexicano en confeccionar para ella.</p></li>
+      <li><span class="pt-y">1990</span><h4>Su Taller, Sus Reglas</h4><p>Después de dos décadas en boutiques ajenas, abre su propio espacio. Más tarde se establece en la calle Londres, Zona Rosa — donde construyó su reputación definitiva.</p></li>
+    </ol>
+  </div>
+
+  <!-- El reconocimiento -->
+  <div class="recon r">
+    <span class="ey">Casa Scabal · Londres &amp; Bruselas · 2012</span>
+    <h3 class="hl">Reconocido entre los <em>tres mejores</em> sastres del mundo</h3>
+    <div class="peers">
+      <div class="peer gold"><div class="peer-n">Gilberto Ortíz</div><div class="peer-d">México · Gilberto Ortíz e Hijos</div></div>
+      <div class="peer"><div class="peer-n">Richard Anderson</div><div class="peer-d">Reino Unido · Sastre de la Reina Isabel II</div></div>
+      <div class="peer"><div class="peer-n">Corneliani</div><div class="peer-d">Italia · Casa de Moda Italiana</div></div>
+    </div>
+    <p class="recon-nota">John Peter Thiessen, dueño de <strong>Scabal</strong>, invitó a Gilberto a recibir su distinción. En Savile Row conoció a <strong>Richard Anderson</strong>, sastre de la Reina Isabel II.</p>
+  </div>
+
+  <!-- Hoy: el legado -->
   <div class="legado-hilo r">
     <figure class="legado-foto">
       <img src="https://mexicanochingon.com/wp-content/uploads/2017/05/sastre-gilberto-ortiz-e-hijos.jpg" alt="Gilberto Ortíz con sus hijos" loading="lazy" decoding="async">
+      <figcaption class="cont-img-badge">
+        <span class="bt-t">Distribuidores Oficiales</span>
+        <span class="bt-s">Scabal · Loro Piana · H&amp;S · AFG · Dormeuil</span>
+      </figcaption>
     </figure>
     <div class="legado-txt">
-      <span class="hilo-y">Hoy</span>
-      <h3>El hilo continúa</h3>
-      <p>Nunca guardó el oficio para sí. Lo enseñó a sus hijos con la misma exigencia con la que él lo aprendió, y hoy ellos sostienen la aguja y el nombre.</p>
-      <ul class="legado-datos">
-        <li>Maestro sastre a los 19 años</li>
-        <li>Primer mexicano en vestir a María Félix</li>
-        <li>Distribuidores certificados de Scabal, Loro Piana, Holland &amp; Sherry y Dormeuil</li>
-      </ul>
+      <span class="ey">Gilberto Ortíz e Hijos · Hoy</span>
+      <h3 class="hl">No vendemos trajes. Preservamos <em>un legado</em>.</h3>
+      <p>Lo que Gilberto Ortíz construyó con décadas de sacrificio, disciplina y honestidad no terminó con él — vive en cada uno de nosotros. Aprendimos el oficio bajo sus manos: a reconocer una tela excepcional, a entender que cada puntada tiene un significado, a tratar cada encargo como si fuera el más importante de la vida.</p>
+      <p>Hoy somos <strong>distribuidores certificados y colaboradores oficiales</strong> de las casas más prestigiosas del mundo: <strong>Scabal, Loro Piana, Holland &amp; Sherry, AFG Esclusiva per Voi</strong> y <strong>Dormeuil</strong>. Una alianza que habla de décadas de confianza mutua y excelencia compartida.</p>
+      <p>Gilberto Ortíz e Hijos no es una sastrería. Es la prueba de que los valores verdaderos trascienden el tiempo.</p>
+      <blockquote class="legado-q">
+        "La honestidad tiene un premio, el éxito."
+        <small>— Gilberto Ortíz Osorio · Maestro Sastre</small>
+      </blockquote>
     </div>
   </div>
 </section>
@@ -841,6 +925,54 @@ html{scroll-padding-top:76px;}
     </div>
   </div>
 
+  <!-- TARJETAS RESUMEN — 4 CASAS PRINCIPALES -->
+  <div class="casas-detalle">
+    <div class="casa-card r">
+      <div class="casa-card-hdr">
+        <div class="casa-card-logo"><svg viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg"><text x="100" y="38" text-anchor="middle" font-family="Cinzel, serif" font-size="22" font-weight="900" fill="currentColor" letter-spacing="6">SCABAL</text><text x="100" y="52" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="8" fill="currentColor" letter-spacing="3" opacity="0.6">LONDON · BRUSSELS</text></svg></div>
+        <div class="casa-card-año">Londres · Bruselas</div>
+      </div>
+      <span class="casa-card-tag">La Casa del Legado</span>
+      <h3>Scabal — el reconocimiento que cambió todo</h3>
+      <p class="casa-card-desc">La casa que coronó a Gilberto Ortíz entre los tres mejores sastres del mundo. Maestros de Huddersfield, dominan el arte de transformar fibras nobles en telas de distinción absoluta.</p>
+      <div class="casa-card-feat"><span class="feat-tag gold">Super 200's</span><span class="feat-tag">Lana virgen</span><span class="feat-tag">Cashmere</span><span class="feat-tag">Savile Row</span></div>
+      <button class="casa-card-btn" onclick="openModal('m-scabal')">Leer más →</button>
+    </div>
+    <div class="casa-card r" style="transition-delay:0.08s;">
+      <div class="casa-card-hdr">
+        <div class="casa-card-logo"><svg viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg"><text x="100" y="36" text-anchor="middle" font-family="Cinzel, serif" font-size="26" font-weight="900" fill="currentColor" letter-spacing="8">ALUMO</text><text x="100" y="52" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="8" fill="currentColor" letter-spacing="3" opacity="0.6">HERISAU · SWITZERLAND · 1845</text></svg></div>
+        <div class="casa-card-año">Herisau · Suiza</div>
+      </div>
+      <span class="casa-card-tag">El Algodón Suizo Perfecto</span>
+      <h3>Alumo — camisería de élite desde los Alpes suizos</h3>
+      <p class="casa-card-desc">Fundada en 1845 en Herisau, Suiza. Referente mundial absoluto en telas para camisería de lujo. Sus algodones egipcios e italianos, tejidos con precisión suiza, son la elección de las mejores camiserías del mundo.</p>
+      <div class="casa-card-feat"><span class="feat-tag gold">Algodón egipcio</span><span class="feat-tag">Popelín suizo</span><span class="feat-tag">Twill premium</span><span class="feat-tag">180+ hilos</span></div>
+      <button class="casa-card-btn" onclick="openModal('m-alumo')">Leer más →</button>
+    </div>
+    <div class="casa-card r" style="transition-delay:0.16s;">
+      <div class="casa-card-hdr">
+        <div class="casa-card-logo"><svg viewBox="0 0 240 60" xmlns="http://www.w3.org/2000/svg"><text x="120" y="32" text-anchor="middle" font-family="Cinzel, serif" font-size="16" font-weight="600" fill="currentColor" letter-spacing="3">HOLLAND &amp; SHERRY</text><text x="120" y="48" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="8" fill="currentColor" letter-spacing="3" opacity="0.6">SAVILE ROW · LONDON · 1836</text></svg></div>
+        <div class="casa-card-año">Savile Row · 1836</div>
+      </div>
+      <span class="casa-card-tag">La Tradición Inglesa</span>
+      <h3>Holland &amp; Sherry — casi 200 años en Savile Row</h3>
+      <p class="casa-card-desc">Fundada en 1836. La última casa de mercaderes de Golden Square aún en operación. Proveedor predilecto de los sastres más exclusivos de Londres y referente de la sastrería mundial.</p>
+      <div class="casa-card-feat"><span class="feat-tag gold">Super 200's cashmere</span><span class="feat-tag">Vicuña pura</span><span class="feat-tag">Tweeds escoceses</span></div>
+      <button class="casa-card-btn" onclick="openModal('m-hs')">Leer más →</button>
+    </div>
+    <div class="casa-card r" style="transition-delay:0.24s;">
+      <div class="casa-card-hdr">
+        <div class="casa-card-logo"><svg viewBox="0 0 220 60" xmlns="http://www.w3.org/2000/svg"><text x="110" y="32" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="22" font-style="italic" font-weight="400" fill="currentColor" letter-spacing="1">Loro Piana</text><text x="110" y="48" text-anchor="middle" font-family="Cinzel, serif" font-size="7" fill="currentColor" letter-spacing="4" opacity="0.6">QUARONA · ITALIA · 1924</text></svg></div>
+        <div class="casa-card-año">Quarona · Italia</div>
+      </div>
+      <span class="casa-card-tag">La Cumbre del Lujo Silencioso</span>
+      <h3>Loro Piana — la realeza del cashmere y la vicuña</h3>
+      <p class="casa-card-desc">Casa italiana fundada en 1924, referente mundial del "quiet luxury". Únicos con derechos exclusivos para procesar vicuña — la fibra más rara del planeta — directamente de los Andes peruanos.</p>
+      <div class="casa-card-feat"><span class="feat-tag gold">Vicuña</span><span class="feat-tag">Baby Cashmere</span><span class="feat-tag">Merino extrafino</span></div>
+      <button class="casa-card-btn" onclick="openModal('m-loro')">Leer más →</button>
+    </div>
+  </div>
+
   <!-- OTRAS CASAS -->
   <div class="otras-casas r">
     <div class="otras-casas-hdr">
@@ -864,6 +996,38 @@ html{scroll-padding-top:76px;}
     </div>
   </div>
 
+  <!-- TEJIDOS -->
+  <div class="tejidos-wrap">
+    <div class="tejidos-hdr r">
+      <span class="ey">Materiales Nobles</span>
+      <h3>Los <em style="color:var(--oro);font-style:italic;">tejidos</em> que trabajamos</h3>
+      <p>Cada fibra, seleccionada con el rigor que distingue a una verdadera sastrería de legado.</p>
+    </div>
+    <div class="tejidos-grid r">
+      <div class="tej"><div class="tej-icon">C</div><div class="tej-name">Cashmere</div><div class="tej-desc">La fibra más noble del mundo. Suavidad inigualable y caída perfecta para piezas que se sienten en cada movimiento.</div></div>
+      <div class="tej"><div class="tej-icon">L</div><div class="tej-name">Lino</div><div class="tej-desc">Fresco, ligero y elegante. La elección para climas cálidos sin perder un solo grado de sofisticación.</div></div>
+      <div class="tej"><div class="tej-icon">A</div><div class="tej-name">Algodón 100%</div><div class="tej-desc">Camisería de la más alta gama. Algodones egipcios y peruanos para una transpirabilidad sin compromiso.</div></div>
+      <div class="tej"><div class="tej-icon">W</div><div class="tej-name">Lana</div><div class="tej-desc">Desde la lana virgen tradicional hasta merinos extrafinos. La base de toda gran sastrería.</div></div>
+      <div class="tej"><div class="tej-icon">S</div><div class="tej-name">Seda</div><div class="tej-desc">El brillo natural y la caída fluida que ningún sintético puede imitar. Para corbatería y forros exclusivos.</div></div>
+      <div class="tej"><div class="tej-icon">M</div><div class="tej-name">Cashmerello</div><div class="tej-desc">Mezcla italiana exclusiva — la suavidad del cashmere combinada con la durabilidad de la lana fina.</div></div>
+    </div>
+  </div>
+
+  <!-- SUPERS -->
+  <div class="supers r">
+    <span class="ey">Finura del hilado</span>
+    <h3>Manejamos desde <em style="color:var(--oro);font-style:italic;">Super 100's</em> hasta <em style="color:var(--oro);font-style:italic;">Super 200's</em></h3>
+    <div class="supers-track">
+      <div class="super-n">S'100<span class="lab">Clásico</span></div>
+      <div class="super-n">S'120<span class="lab">Premium</span></div>
+      <div class="super-n">S'130<span class="lab">Refinado</span></div>
+      <div class="super-n">S'150<span class="lab">Lujo</span></div>
+      <div class="super-n">S'170<span class="lab">Excepcional</span></div>
+      <div class="super-n">S'180<span class="lab">Exclusivo</span></div>
+      <div class="super-n">S'200<span class="lab">Élite</span></div>
+    </div>
+    <p class="supers-note">El número "Super" indica la finura del hilo de lana — entre mayor el número, más fino y suave el tejido. Reservado para los conocedores que exigen lo más selecto.</p>
+  </div>
 </section>
 
 <!-- MODALES -->
@@ -1097,19 +1261,19 @@ html{scroll-padding-top:76px;}
       <div class="svc-n">01</div>
       <h3 class="svc-name">Traje a la<br>Medida</h3>
       <p class="svc-desc">La misma tradición que vistió a María Félix. Confeccionado con telas Scabal, Loro Piana, H&amp;S o Dormeuil — tú eliges la casa.</p>
-      <a href="#citas" class="svc-lnk">Agendar cita →</a>
+      <a href="#citas" class="svc-lnk">Consultar →</a>
     </div>
     <div class="svc r" style="transition-delay:0.1s;">
       <div class="svc-n">02</div>
-      <h3 class="svc-name">Camisería<br>a la Medida</h3>
-      <p class="svc-desc">Camisas confeccionadas en telas Alumo, AFG Esclusiva per Voi y algodones premium. Camisería de talla mundial.</p>
-      <a href="#citas" class="svc-lnk">Cotizar →</a>
+      <h3 class="svc-name">Camisería<br>Italiana</h3>
+      <p class="svc-desc">Camisas confeccionadas en telas AFG Esclusiva per Voi y algodones premium. Camisería de talla mundial.</p>
+      <a href="#citas" class="svc-lnk">Ver Colección →</a>
     </div>
     <div class="svc r" style="transition-delay:0.2s;">
       <div class="svc-n">03</div>
       <h3 class="svc-name">Accesorios<br>Importados</h3>
-      <p class="svc-desc">Cinturones Scabal de cocodrilo genuino, gorras de tweed inglés y más — el complemento perfecto, disponible en línea.</p>
-      <a href="#tienda" class="svc-lnk">Ir a la tienda →</a>
+      <p class="svc-desc">Corbatas de seda italiana, gemelos, pañuelos y más — el complemento perfecto para tu vestuario.</p>
+      <a href="#tienda" class="svc-lnk">Explorar →</a>
     </div>
   </div>
 </section>
