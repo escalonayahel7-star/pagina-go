@@ -563,6 +563,9 @@ html{scroll-padding-top:76px;}
 
 
 
+
+
+
 /* =====================  v3 — MINIMALISMO DE LUJO  ===================== */
 /* Hero: enlaces finos, como el diseño original */
 .hero-ctas{gap:26px;align-items:center;margin-top:34px;}
@@ -733,6 +736,70 @@ html{scroll-padding-top:76px;}
 .tejidos-linea{text-align:center;margin-top:40px;font-family:'Cinzel',serif;font-size:9px;letter-spacing:0.42em;text-transform:uppercase;color:rgba(242,237,228,0.55);line-height:2.2;}
 .tejidos-linea span{color:var(--oro);margin:0 10px;}
 @media(max-width:860px){.legado-foto img{aspect-ratio:4/3;}.hilo-hdr .bt{font-size:17px;text-align:center;}}
+/* =====================  v7 clientes + telas  ===================== */
+.cli7{background:var(--gris1);position:relative;text-align:center;border-top:1px solid var(--dim);border-bottom:1px solid var(--dim);}
+.cli7::before,.cli7::after{content:'';position:absolute;left:50%;width:1px;height:56px;background:linear-gradient(var(--oro),transparent);transform:translateX(-50%);}
+.cli7::before{top:0;}.cli7::after{bottom:0;background:linear-gradient(transparent,var(--oro));}
+.cli7-hdr{max-width:720px;margin:0 auto 44px;}
+.cli7-hdr .hl{font-size:clamp(32px,4.4vw,54px);}
+.cli7-hdr .hl em{color:var(--oro);font-style:italic;}
+.cli7-intro{margin-top:18px;font-size:18px;line-height:1.7;color:var(--texto);font-style:italic;}
+.cli7-star{display:flex;justify-content:center;align-items:center;gap:28px;flex-wrap:wrap;font-family:'Cinzel',serif;font-size:clamp(17px,2vw,24px);letter-spacing:0.16em;color:var(--blanco);margin-bottom:26px;}
+.cli7-star i{font-style:normal;color:var(--oro);font-size:12px;}
+.cli7-list{max-width:860px;margin:0 auto 64px;font-size:18px;line-height:2;color:rgba(242,237,228,0.72);font-style:italic;}
+.cli7-list i{font-style:normal;color:var(--oro);margin:0 8px;opacity:.7;}
+.cli7-gal{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:1fr 1fr;gap:14px;max-width:1080px;margin:0 auto;aspect-ratio:16/9.5;}
+.cli7-gal figure{position:relative;overflow:hidden;margin:0;border:1px solid var(--dim);}
+.cli7-gal .g-main{grid-row:1/3;}
+.cli7-gal img{width:100%;height:100%;object-fit:cover;filter:grayscale(.35) contrast(1.05);transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .8s;}
+.cli7-gal figure:hover img{transform:scale(1.04);filter:grayscale(0) contrast(1.05);}
+.cli7-gal figcaption{position:absolute;inset:auto 0 0 0;padding:40px 22px 18px;background:linear-gradient(transparent,rgba(0,0,0,.85));text-align:left;}
+.cli7-gal figcaption span{font-family:'Cinzel',serif;font-size:9px;letter-spacing:.4em;text-transform:uppercase;color:var(--oro);}
+.cli7-gal .g-main figcaption span{font-size:10.5px;}
+@media(max-width:760px){
+ .cli7-gal{grid-template-columns:1fr 1fr;grid-template-rows:auto auto;aspect-ratio:auto;gap:8px;}
+ .cli7-gal .g-main{grid-row:auto;grid-column:1/3;aspect-ratio:4/3;}
+ .cli7-gal figure:not(.g-main){aspect-ratio:3/4;}
+ .cli7-gal figcaption{padding:28px 12px 12px;}
+ .cli7-gal figcaption span{font-size:7.5px;letter-spacing:.28em;}
+ .cli7-list{font-size:16px;margin-bottom:44px;}
+ .cli7-star{gap:14px;flex-direction:column;}
+ .cli7-star i{display:none;}
+}
+/* telas unificada */
+.casas-grid.v7{display:flex;flex-wrap:wrap;justify-content:center;gap:1px;background:transparent;border:0;max-width:1180px;margin:0 auto 18px;}
+.casas-grid.v7 .casa{flex:0 1 calc(25% - 1px);outline:1px solid var(--dim);padding:34px 20px;}
+.casas-hint{text-align:center;font-family:'Cinzel',serif;font-size:8px;letter-spacing:.45em;text-transform:uppercase;color:rgba(201,168,76,.55);margin-bottom:84px;}
+.materia{display:grid;grid-template-columns:1fr 1fr;gap:0;max-width:1080px;margin:0 auto;border-top:1px solid var(--dim);}
+.mat-col{padding:56px 48px 8px;text-align:left;}
+.mat-col+.mat-col{border-left:1px solid var(--dim);}
+.mat-col h3{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(24px,2.6vw,32px);line-height:1.2;margin-bottom:34px;}
+.mat-col h3 em{color:var(--oro);font-style:italic;}
+.escala{position:relative;padding:22px 0 0;margin-bottom:30px;}
+.escala-linea{position:absolute;top:28px;left:0;right:0;height:1px;background:linear-gradient(90deg,rgba(201,168,76,.25),var(--oro-s));}
+.escala-pts{display:flex;justify-content:space-between;list-style:none;position:relative;}
+.escala-pts li{display:flex;flex-direction:column;align-items:center;gap:14px;}
+.escala-pts li::before{content:'';width:7px;height:7px;border-radius:50%;background:#000;border:1px solid var(--oro);margin-top:-3px;}
+.escala-pts li:last-child::before{background:var(--oro);box-shadow:0 0 12px rgba(226,192,104,.6);}
+.escala-pts b{font-family:'Cinzel',serif;font-weight:400;font-size:12px;letter-spacing:.08em;color:var(--blanco);}
+.escala-ext{display:flex;justify-content:space-between;margin-top:16px;font-size:13px;font-style:italic;color:var(--texto);}
+.mat-nota{font-size:16px;line-height:1.75;color:var(--texto);}
+.fibras{list-style:none;}
+.fibras li{display:grid;grid-template-columns:130px 1fr;gap:18px;padding:13px 0;border-bottom:1px solid rgba(201,168,76,.08);align-items:baseline;}
+.fibras li:last-child{border-bottom:0;}
+.fibras b{font-family:'Cinzel',serif;font-weight:400;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--oro);}
+.fibras span{font-size:16px;line-height:1.5;color:rgba(242,237,228,.72);}
+@media(max-width:860px){
+ .casas-grid.v7 .casa{flex:0 1 calc(50% - 1px);padding:26px 12px;}
+ .materia{grid-template-columns:1fr;}
+ .mat-col{padding:44px 4px 12px;}
+ .mat-col+.mat-col{border-left:0;border-top:1px solid var(--dim);}
+ .fibras li{grid-template-columns:1fr;gap:4px;}
+ .escala-pts b{font-size:10px;}
+ .casas-hint{margin-bottom:56px;}
+}
+.cli7-list span{white-space:nowrap;}
+@media(max-width:760px){.cli7-list i{display:none;}.cli7-list span{display:inline-block;margin:0 9px;}}
 </style>
 </head>
 <body>
@@ -889,12 +956,37 @@ html{scroll-padding-top:76px;}
   <p class="tienda-more r">¿Buscas una pieza a la medida? <a href="#citas">Agenda una cita</a> &nbsp;·&nbsp; <a href="#" data-wa="Hola, me interesa una pieza de la tienda en línea.">Escríbenos</a></p>
 </section>
 
-<!-- FOTOS -->
-<div class="fotos-3">
-  <div class="fi r"><img src="https://mexicanochingon.com/wp-content/uploads/2017/05/confeccion-del-sastre-gilberto-ortiz.jpg" alt="Confección a mano" loading="lazy" decoding="async"><div class="fi-cap">El arte del hilvanado</div></div>
-  <div class="fi r" style="transition-delay:0.1s;"><img src="https://mexicanochingon.com/wp-content/uploads/2017/05/confeccion-de-trajes-de-gilberto-ortiz.jpg" alt="Confección" loading="lazy" decoding="async"><div class="fi-cap">Confección de trajes</div></div>
-  <div class="fi r" style="transition-delay:0.2s;"><img src="https://mexicanochingon.com/wp-content/uploads/2017/05/telas-scabal-del-sastre-gilberto-ortiz.jpg" alt="Telas Scabal" loading="lazy" decoding="async"><div class="fi-cap">Colección de telas</div></div>
-</div>
+
+<!-- CLIENTES DE HONOR -->
+<section class="s cli7" id="clientes">
+  <div class="cli7-hdr r">
+    <span class="ey">Clientes de Honor</span>
+    <h2 class="hl">Quienes han confiado en <em>nuestras manos</em></h2>
+    <p class="cli7-intro">A lo largo de décadas, hemos vestido a figuras icónicas de la cultura, el espectáculo y la política mexicana.</p>
+  </div>
+
+  <div class="cli7-star r">
+    <span>María Félix</span>
+    <i>✦</i>
+    <span>Un ex-presidente de México</span>
+  </div>
+  <p class="cli7-list r"><span>Juan Gabriel</span> <i>·</i> <span>Joaquín López Dóriga</span> <i>·</i> <span>Rodolfo de Anda</span> <i>·</i> <span>Cuco Sánchez</span> <i>·</i> <span>David Reynoso</span> <i>·</i> <span>Enrique Álvarez Félix</span> <i>·</i> <span>Juan Torres</span> <i>·</i> <span>Francisco Trillas</span> <i>·</i> <span>Freddy Farca</span> <i>·</i> <span>Pedro Ferris Santa Cruz</span> <i>·</i> <span>Don Francisco Porrúa</span> <i>·</i> <span>Pablo Carrillo</span></p>
+
+  <div class="cli7-gal r">
+    <figure class="g-main">
+      <img src="img/lopez-doriga.webp" alt="Gilberto Ortíz con Joaquín López Dóriga" loading="lazy" decoding="async">
+      <figcaption><span>Con Joaquín López Dóriga</span></figcaption>
+    </figure>
+    <figure>
+      <img src="img/medidas.webp" alt="Gilberto Ortíz tomando medidas" loading="lazy" decoding="async">
+      <figcaption><span>Precisión milimétrica</span></figcaption>
+    </figure>
+    <figure>
+      <img src="img/greda.webp" alt="Gilberto Ortíz trazando con greda en su taller" loading="lazy" decoding="async">
+      <figcaption><span>El trazo que precede la perfección</span></figcaption>
+    </figure>
+  </div>
+</section>
 
 <!-- ============================
      SECCIÓN NUESTRAS TELAS
@@ -907,69 +999,70 @@ html{scroll-padding-top:76px;}
   <p class="telas-sub r">Trabajamos directamente con las casas de telas que definen el estándar mundial de la sastrería. Cada metro de tela que cruza nuestro taller carga siglos de tradición y la firma de los maestros tejedores más reputados de Europa.</p>
 
   <!-- LOGOS GRID — 4 CASAS PRINCIPALES -->
-  <div class="casas-grid r">
-    <div class="casa" onclick="openModal('m-scabal')">
+  <div class="casas-grid v7 r">
+<div class="casa" onclick="openModal('m-scabal')">
       <div class="casa-logo"><svg viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg"><text x="100" y="38" text-anchor="middle" font-family="Cinzel, serif" font-size="22" font-weight="900" fill="currentColor" letter-spacing="6">SCABAL</text><text x="100" y="52" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="8" fill="currentColor" letter-spacing="3" opacity="0.6">LONDON · BRUSSELS</text></svg></div>
       <div class="casa-origen">Reino Unido</div>
       <div class="casa-fundacion">Desde 1938</div>
     </div>
-    <div class="casa" onclick="openModal('m-alumo')">
+<div class="casa" onclick="openModal('m-alumo')">
       <div class="casa-logo"><svg viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg"><text x="100" y="36" text-anchor="middle" font-family="Cinzel, serif" font-size="26" font-weight="900" fill="currentColor" letter-spacing="8">ALUMO</text><text x="100" y="52" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="8" fill="currentColor" letter-spacing="3" opacity="0.6">HERISAU · SWITZERLAND · 1845</text></svg></div>
       <div class="casa-origen">Suiza</div>
       <div class="casa-fundacion">Desde 1845</div>
     </div>
-    <div class="casa" onclick="openModal('m-hs')">
+<div class="casa" onclick="openModal('m-hs')">
       <div class="casa-logo"><svg viewBox="0 0 240 60" xmlns="http://www.w3.org/2000/svg"><text x="120" y="32" text-anchor="middle" font-family="Cinzel, serif" font-size="16" font-weight="600" fill="currentColor" letter-spacing="3">HOLLAND &amp; SHERRY</text><text x="120" y="48" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="8" fill="currentColor" letter-spacing="3" opacity="0.6">SAVILE ROW · LONDON · 1836</text></svg></div>
       <div class="casa-origen">Reino Unido</div>
       <div class="casa-fundacion">Desde 1836</div>
     </div>
-    <div class="casa" onclick="openModal('m-loro')">
+<div class="casa" onclick="openModal('m-loro')">
       <div class="casa-logo"><svg viewBox="0 0 220 60" xmlns="http://www.w3.org/2000/svg"><text x="110" y="32" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="22" font-style="italic" font-weight="400" fill="currentColor" letter-spacing="1">Loro Piana</text><text x="110" y="48" text-anchor="middle" font-family="Cinzel, serif" font-size="7" fill="currentColor" letter-spacing="4" opacity="0.6">QUARONA · ITALIA · 1924</text></svg></div>
       <div class="casa-origen">Italia</div>
       <div class="casa-fundacion">Desde 1924</div>
     </div>
-  </div>
-
-  <!-- OTRAS CASAS -->
-  <div class="otras-casas r">
-    <div class="otras-casas-hdr">
-      <span class="ey">También trabajamos con</span>
-      <h3>Otras casas de prestigio mundial</h3>
-      <p>Distribuidores certificados de las siguientes casas de tela de alta sastrería.</p>
-    </div>
-    <div class="otras-grid">
-      <div class="casa" onclick="openModal('m-afg')" style="padding:28px 20px;">
+<div class="casa" onclick="openModal('m-afg')">
         <div class="casa-logo"><svg viewBox="0 0 240 60" xmlns="http://www.w3.org/2000/svg"><text x="120" y="28" text-anchor="middle" font-family="Cinzel, serif" font-size="20" font-weight="900" fill="currentColor" letter-spacing="6">AFG</text><text x="120" y="42" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="10" font-style="italic" fill="currentColor" letter-spacing="2">Esclusiva per Voi</text><text x="120" y="54" text-anchor="middle" font-family="Cinzel, serif" font-size="7" fill="currentColor" letter-spacing="3" opacity="0.6">ITALY</text></svg></div>
         <div class="casa-origen">Italia</div><div class="casa-fundacion">Exclusivo</div>
       </div>
-      <div class="casa" onclick="openModal('m-dormeuil')" style="padding:28px 20px;">
+<div class="casa" onclick="openModal('m-dormeuil')">
         <div class="casa-logo"><svg viewBox="0 0 220 60" xmlns="http://www.w3.org/2000/svg"><text x="110" y="32" text-anchor="middle" font-family="Cinzel, serif" font-size="20" font-weight="600" fill="currentColor" letter-spacing="5">DORMEUIL</text><text x="110" y="48" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="8" font-style="italic" fill="currentColor" letter-spacing="3" opacity="0.6">PARIS · LONDON · 1842</text></svg></div>
         <div class="casa-origen">Francia / Reino Unido</div><div class="casa-fundacion">Desde 1842</div>
       </div>
-      <div class="casa" onclick="openModal('m-vitale')" style="padding:28px 20px;">
+<div class="casa" onclick="openModal('m-vitale')">
         <div class="casa-logo"><svg viewBox="0 0 240 70" xmlns="http://www.w3.org/2000/svg"><text x="120" y="22" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="11" font-style="italic" fill="currentColor" letter-spacing="2" opacity="0.7">VITALE</text><text x="120" y="44" text-anchor="middle" font-family="Cinzel, serif" font-size="17" font-weight="900" fill="currentColor" letter-spacing="4">BARBERIS</text><text x="120" y="60" text-anchor="middle" font-family="Cinzel, serif" font-size="9" font-weight="600" fill="currentColor" letter-spacing="6">CANONICO</text></svg></div>
         <div class="casa-origen">Italia</div><div class="casa-fundacion">Desde 1663</div>
       </div>
-    </div>
   </div>
 
+  <p class="casas-hint r">Toca cada casa para conocer su historia</p>
 
-
-  <!-- SUPERS -->
-  <div class="supers r">
-    <span class="ey">Finura del hilado</span>
-    <h3>Manejamos desde <em style="color:var(--oro);font-style:italic;">Super 100's</em> hasta <em style="color:var(--oro);font-style:italic;">Super 200's</em></h3>
-    <div class="supers-track">
-      <div class="super-n">S'100<span class="lab">Clásico</span></div>
-      <div class="super-n">S'120<span class="lab">Premium</span></div>
-      <div class="super-n">S'130<span class="lab">Refinado</span></div>
-      <div class="super-n">S'150<span class="lab">Lujo</span></div>
-      <div class="super-n">S'170<span class="lab">Excepcional</span></div>
-      <div class="super-n">S'180<span class="lab">Exclusivo</span></div>
-      <div class="super-n">S'200<span class="lab">Élite</span></div>
+  <!-- MATERIA: finura + fibras -->
+  <div class="materia r">
+    <div class="mat-col">
+      <span class="ey">Finura del hilado</span>
+      <h3>De <em>Super 100's</em> a <em>Super 200's</em></h3>
+      <div class="escala" aria-label="Escala de finura de Super 100's a Super 200's">
+        <div class="escala-linea"></div>
+        <ol class="escala-pts">
+          <li><b>100</b></li><li><b>120</b></li><li><b>130</b></li><li><b>150</b></li><li><b>170</b></li><li><b>180</b></li><li><b>200</b></li>
+        </ol>
+        <div class="escala-ext"><span>Clásico</span><span>Élite</span></div>
+      </div>
+      <p class="mat-nota">El número "Super" indica la finura del hilo de lana: entre mayor el número, más fino y suave el tejido. Reservado para los conocedores que exigen lo más selecto.</p>
     </div>
-    <p class="supers-note">El número "Super" indica la finura del hilo de lana — entre mayor el número, más fino y suave el tejido. Reservado para los conocedores que exigen lo más selecto.</p>
-  <p class="tejidos-linea r">Cashmere<span>✦</span>Lino<span>✦</span>Algodón 100%<span>✦</span>Lana<span>✦</span>Seda<span>✦</span>Cashmerello</p>
+    <div class="mat-col">
+      <span class="ey">Fibras nobles</span>
+      <h3>Cada fibra, seleccionada con <em>rigor</em></h3>
+      <ul class="fibras">
+        <li><b>Cashmere</b><span>La fibra más noble del mundo, de caída perfecta.</span></li>
+        <li><b>Lino</b><span>Fresco y ligero, sin perder sofisticación.</span></li>
+        <li><b>Algodón 100%</b><span>Egipcio y peruano, para camisería de alta gama.</span></li>
+        <li><b>Lana</b><span>De la lana virgen al merino extrafino.</span></li>
+        <li><b>Seda</b><span>Brillo natural para corbatería y forros exclusivos.</span></li>
+        <li><b>Cashmerello</b><span>La suavidad del cashmere con la firmeza de la lana fina.</span></li>
+      </ul>
+    </div>
+  </div>
 </section>
 
 <!-- MODALES -->
@@ -1161,36 +1254,6 @@ html{scroll-padding-top:76px;}
     </div>
   </div>
 </div>
-
-<!-- FOTOS TALLER -->
-<div class="fotos-3">
-  <div class="fi r"><img src="https://mexicanochingon.com/wp-content/uploads/2017/05/gilberto-ortiz-con-greda-en-taller.jpg" alt="Greda en el taller" loading="lazy" decoding="async"><div class="fi-cap">El trazo que precede la perfección</div></div>
-  <div class="fi r" style="transition-delay:0.1s;"><img src="https://mexicanochingon.com/wp-content/uploads/2017/05/sastre-gilberto-ortiz-tomando-medidas.jpg" alt="Tomando medidas" loading="lazy" decoding="async"><div class="fi-cap">Precisión milimétrica</div></div>
-  <div class="fi r" style="transition-delay:0.2s;"><img src="https://mexicanochingon.com/wp-content/uploads/2017/05/sastre-gilberto-ortiz-y-joaquin-lopez-doriga.jpg" alt="Joaquín López Dóriga" loading="lazy" decoding="async"><div class="fi-cap">Con Joaquín López Dóriga</div></div>
-</div>
-
-<!-- CLIENTES -->
-<section class="s-sm cli-s r">
-  <span class="ey" style="display:block;">Clientes de Honor</span>
-  <h2 class="hl">Quienes han confiado en <em>nuestras manos</em></h2>
-  <p class="cli-intro">A lo largo de décadas, hemos vestido a figuras icónicas de la cultura, el espectáculo y la política mexicana.</p>
-  <div class="cli-list">
-    <span class="cli star">María Félix</span>
-    <span class="cli">Juan Gabriel</span>
-    <span class="cli">Joaquín López Dóriga</span>
-    <span class="cli">Rodolfo de Anda</span>
-    <span class="cli">Cuco Sánchez</span>
-    <span class="cli">David Reynoso</span>
-    <span class="cli">Enrique Álvarez Félix</span>
-    <span class="cli">Juan Torres</span>
-    <span class="cli">Francisco Trillas</span>
-    <span class="cli">Freddy Farca</span>
-    <span class="cli">Pedro Ferris Santa Cruz</span>
-    <span class="cli">Don Francisco Porrúa</span>
-    <span class="cli">Pablo Carrillo</span>
-    <span class="cli star">Un ex-presidente de México</span>
-  </div>
-</section>
 
 <!-- SERVICIOS -->
 <section class="s svc-s" id="servicios">
