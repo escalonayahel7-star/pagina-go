@@ -567,6 +567,7 @@ html{scroll-padding-top:76px;}
 
 
 
+
 /* =====================  v3 — MINIMALISMO DE LUJO  ===================== */
 /* Hero: enlaces finos, como el diseño original */
 .hero-ctas{gap:26px;align-items:center;margin-top:34px;}
@@ -801,6 +802,26 @@ html{scroll-padding-top:76px;}
 }
 .cli7-list span{white-space:nowrap;}
 @media(max-width:760px){.cli7-list i{display:none;}.cli7-list span{display:inline-block;margin:0 9px;}}
+/* =====================  v8 panorama  ===================== */
+.pano{max-width:1120px;margin:-24px auto 72px;}
+.pano-svg{display:block;width:100%;height:auto;overflow:visible;}
+.pano-draw{stroke-dasharray:1 1;stroke-dashoffset:1;transition:stroke-dashoffset 2.6s cubic-bezier(.4,0,.2,1) .3s;}
+.pano.in .pano-draw{stroke-dashoffset:0;}
+.pano-end{opacity:0;transition:opacity .6s 2.7s;}
+.pano.in .pano-end{opacity:1;}
+.pano-cap{display:flex;justify-content:space-between;margin-top:16px;padding:0 2%;font-family:'Cinzel',serif;font-size:8.5px;letter-spacing:.42em;text-transform:uppercase;color:rgba(201,168,76,.75);}
+.pano-cap span:last-child{color:rgba(242,237,228,.6);}
+/* hilo-mid: datos limpios, sin línea rota */
+.hilo-svg{display:none !important;}
+.hilo-mid::before{display:none !important;}
+.hilo-mid{padding:20px 0;}
+.hilo-dato{background:transparent;}
+@media(max-width:860px){
+ .pano{margin:0 -6px 52px;}
+ .pano-cap{font-size:7px;letter-spacing:.24em;padding:0;}
+ .hilo-mid{justify-content:center;gap:48px;padding:36px 0;border-top:1px solid var(--dim);border-bottom:1px solid var(--dim);margin:30px 0;}
+}
+@media(prefers-reduced-motion:reduce){.pano-draw{transition:none;stroke-dashoffset:0;}.pano-end{opacity:1;}}
 </style>
 </head>
 <body>
@@ -871,6 +892,23 @@ html{scroll-padding-top:76px;}
     <h2 class="hl">El sastre mexicano que conquistó <em>Savile Row</em></h2>
     <p class="bt">Gilberto Ortíz Osorio llegó a la Ciudad de México sin recursos, durmiendo bajo los puentes del Centro Histórico. Décadas de disciplina, honestidad y amor sin reservas por el oficio lo llevaron al reconocimiento más alto de la sastrería mundial.</p>
   </div>
+
+  <!-- Panorama: del pueblo a la ciudad -->
+  <figure class="pano r">
+    <svg class="pano-svg" viewBox="0 0 1200 210" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Del pueblo de San Andrés Lagunas, Oaxaca, a la Ciudad de México">
+  <defs>
+    <linearGradient id="pvg" x1="0" x2="1"><stop offset="0" stop-color="#C9A84C" stop-opacity=".0"/><stop offset=".25" stop-color="#C9A84C" stop-opacity=".55"/><stop offset="1" stop-color="#C9A84C" stop-opacity=".35"/></linearGradient>
+    <linearGradient id="pcg" x1="0" x2="1"><stop offset="0" stop-color="#F2EDE4" stop-opacity=".22"/><stop offset=".8" stop-color="#F2EDE4" stop-opacity=".5"/><stop offset="1" stop-color="#F2EDE4" stop-opacity=".0"/></linearGradient>
+    <mask id="pmask"><path class="pano-draw" d="M300 196 C 440 120, 640 120, 752 196" pathLength="1" fill="none" stroke="#fff" stroke-width="4"/></mask>
+  </defs>
+  <g fill="url(#pvg)"><path opacity=".45" d="M0 200 L0 146 C 60 116 120 114 180 136 C 230 154 270 120 330 112 C 400 104 450 146 560 200 Z"/><rect x="30" y="172" width="46" height="28"/><polygon points="26,172 53.0,160 80,172"/><rect x="92" y="178" width="34" height="22"/><polygon points="88,178 109.0,168 130,178"/><circle cx="150" cy="183" r="11"/><rect x="148.5" y="192" width="3" height="8"/><path d="M169 200 L164 178 L172 197 L170 170 L177 196 L182 166 L182 196 L188 172 L185 197 L194 180 L187 200 Z"/><rect x="206" y="162" width="62" height="38"/><polygon points="202,162 237,144 272,162"/><rect x="268" y="126" width="24" height="74"/><path d="M266 126 Q280 104 294 126 Z"/><rect x="278" y="100" width="4" height="10"/><rect x="279" y="90" width="2" height="12"/><rect x="275" y="94" width="10" height="2"/><rect x="316" y="174" width="44" height="26"/><polygon points="312,174 338.0,162 364,174"/><circle cx="380" cy="185" r="9"/><rect x="378.5" y="192" width="3" height="8"/><rect x="398" y="182" width="32" height="18"/><polygon points="394,182 414.0,173 434,182"/><rect x="448" y="162" width="6" height="38" rx="3"/><rect x="456" y="146" width="6" height="54" rx="3"/><rect x="464" y="156" width="6" height="44" rx="3"/><rect x="472" y="170" width="6" height="30" rx="3"/><path d="M492.8 200 L489 182 L495 198 L494 176 L499 197 L503 173 L503 197 L508 178 L506 198 L513 184 L507.2 200 Z"/></g>
+  <g fill="url(#pcg)"><rect x="736" y="164" width="22" height="36"/><rect x="838" y="142" width="20" height="58"/><rect x="884" y="126" width="22" height="74"/><rect x="908" y="108" width="30" height="92"/><rect x="984" y="92" width="24" height="108"/><rect x="1010" y="122" width="34" height="78"/><rect x="1124" y="132" width="28" height="68"/><rect x="1156" y="102" width="44" height="98"/><rect x="760" y="172" width="72" height="28"/><path d="M772 172 Q796 138 820 172 Z"/><rect x="794" y="134" width="4" height="10"/><rect x="852" y="190" width="28" height="10"/><rect x="863" y="112" width="6" height="78"/><path d="M866 112 L857 97 L866 102 L875 97 Z"/><circle cx="866" cy="96" r="2.4"/><path d="M944 200 L947 72 L973 72 L976 200 Z"/><rect x="949" y="60" width="22" height="12"/><rect x="953" y="50" width="14" height="10"/><rect x="959" y="20" width="2" height="30"/><rect x="1050" y="142" width="18" height="58"/><path d="M1050 142 Q1059 124 1068 142 Z"/><rect x="1100" y="142" width="18" height="58"/><path d="M1100 142 Q1109 124 1118 142 Z"/><rect x="1068" y="160" width="32" height="40"/><path d="M1070 160 Q1084 136 1098 160 Z"/></g>
+  <line x1="0" y1="200.5" x2="1200" y2="200.5" stroke="#C9A84C" stroke-opacity=".35" stroke-width="1"/>
+  <path d="M300 196 C 440 120, 640 120, 752 196" fill="none" stroke="#E2C068" stroke-width="1.6" stroke-dasharray="7 6" mask="url(#pmask)"/>
+  <circle cx="300" cy="196" r="3.2" fill="#E2C068"/><circle class="pano-end" cx="752" cy="196" r="3.2" fill="#E2C068"/>
+</svg>
+    <figcaption class="pano-cap"><span>San Andrés Lagunas · Oaxaca</span><span>Ciudad de México</span></figcaption>
+  </figure>
 
   <!-- El hilo: del origen a Londres -->
   <div class="hilo r">
